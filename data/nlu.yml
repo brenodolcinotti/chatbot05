@@ -1,0 +1,52 @@
+version: "3.1"
+
+nlu:
+- intent: saudacao
+  examples: |
+    - oi
+    - olá
+    - e ai
+    - bom dia
+    - boa tarde
+    - boa noite
+
+- intent: despedida
+  examples: |
+    - tchau
+    - até mais
+    - adeus
+    - falou
+    - até logo
+
+- intent: converter_moeda
+  examples: |
+    - converta [100](valor) [dolares](moeda_origem) para [reais](moeda_destino)
+    - quanto é [50](valor) [USD](moeda_origem) em [BRL](moeda_destino)
+    - [200](valor) [euros](moeda_origem) para [reais](moeda_destino)
+    - quero converter [300](valor) [reais](moeda_origem) para [dolares](moeda_destino)
+    - quanto dá [10](valor) [USD](moeda_origem) em [EUR](moeda_destino)
+    - converta [500](valor) [BRL](moeda_origem) para [USD](moeda_destino)
+    - [100](valor) [reais](moeda_origem) em [dolares](moeda_destino)
+
+- intent: informar_dados
+  examples: |
+    - [100](valor)
+    - [50](valor)
+    - [1500](valor)
+    - [USD](moeda_origem)
+    - [BRL](moeda_destino)
+    - [dolar](moeda_origem)
+    - [real](moeda_destino)
+    - [euro](moeda_origem)
+
+- intent: listar_moedas
+  examples: |
+    - quais moedas você suporta
+    - listar moedas
+    - que moedas posso usar
+    - me mostre as moedas
+
+entities:
+- valor
+- moeda_origem
+- moeda_destino

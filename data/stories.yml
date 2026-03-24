@@ -1,0 +1,23 @@
+version: "3.1"
+
+stories:
+
+- story: saudacao
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+
+- story: despedida
+  steps:
+  - intent: despedida
+  - action: utter_despedida
+
+- story: conversao direta
+  steps:
+  - intent: converter_moeda
+  - action: action_converter_moeda
+
+- story: listar moedas
+  steps:
+  - intent: listar_moedas
+  - action: action_listar_moedas
